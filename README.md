@@ -1,1 +1,1 @@
-# Digagrma-DER
+# Diagrama-DER
